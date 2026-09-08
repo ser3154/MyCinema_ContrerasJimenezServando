@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyCinema_ContrerasJimenezServando</string>
+    <string name="email">Correo electronico</string>
+    <string name="password">Contraseña</string>
+    <string name="sign_in">Registrar</string>
+    <color name="dark_gray">#212020</color>
+    <string name="sample_data">De regreso a la Tierra, la nave de carga Nostromo interrumpe su viaje y despierta a sus siete tripulantes. El ordenador central, MADRE, ha detectado la misteriosa transmisión de una forma de vida desconocida, procedente de un planeta cercano aparentemente deshabitado. La nave se dirige entonces al extraño planeta para investigar el origen de la comunicación.</string>
+</resources>
