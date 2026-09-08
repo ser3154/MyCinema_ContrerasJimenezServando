@@ -48,7 +48,9 @@
         android:backgroundTint="@color/blue"
         android:layout_marginTop="60dp"
         android:layout_gravity="center"
-        android:text="@string/sign_in"/>
+        android:text="@string/sign_in"
+        android:id="@+id/btnSign_in"
+        />
 
 
 
